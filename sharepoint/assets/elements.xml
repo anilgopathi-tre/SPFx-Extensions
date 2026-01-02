@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="HubNavApp"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ClientSideComponentId="acc15839-331f-4e1e-8dc1-65ad01d9b840"
+        ClientSideComponentProperties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </CustomAction>
+</Elements>

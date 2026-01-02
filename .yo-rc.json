@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "hub-nav-app-customizer",
+    "libraryId": "962af8ca-d186-44ea-a76b-7d4e1241440c",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "HubNavAppCustomizer",
+    "solutionShortDescription": "HubNavAppCustomizer description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

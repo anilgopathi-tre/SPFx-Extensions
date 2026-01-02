@@ -1,0 +1,62 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/_SPFabricCore.scss';
+
+
+
+//@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+:global(body.ghn-enabled) {
+  .ms-HubNav,
+  div[class*="CompositeHeader"] div[class*="HubNav"] {
+    display: none !important;
+  }
+}
+
+:global(.ghn) {
+  background: $ms-color-white;
+  border-bottom: 1px solid $ms-color-neutralLight;
+
+}
+
+:global(.ghn__list) {
+    display: flex;
+    gap: 20px;
+    padding: 10px 20px;
+    margin: 0;
+    list-style: none;
+  }
+
+  :global(.ghn__link) {
+    text-decoration: none;
+    color: $ms-color-neutralPrimary;
+    padding: 6px 10px;
+
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
+  }
+
+  /* Current site */
+:global(.ghn__link--current) {
+  font-weight: 700;
+  color: $ms-color-themePrimary;
+  border-bottom: 2px solid $ms-color-themePrimary;
+}
+
+ /* Mega menu (optional, future-safe) */
+:global(.ghn__mega) {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  background-color: $ms-color-white;
+  border: 1px solid $ms-color-neutralLight;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 8px 12px;
+  z-index: 1000;
+}
+
+:global(.ghn__mega--open) {
+  display: block;
+}
